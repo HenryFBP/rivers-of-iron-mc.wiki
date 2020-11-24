@@ -11,7 +11,7 @@ Download the pack here:
 
 # TOC
 
-## [Controls](Controls.md)
+## [Controls](Controls)
 
 ## [Mods](Mods.md)
 
