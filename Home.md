@@ -13,8 +13,8 @@ Download the pack here:
 
 ## [Controls](Controls)
 
-## [Mods](Mods.md)
+## [Mods](Mods)
 
-## [Quests](Quests.md)
+## [Quests](Quests)
 
-## [Oregen](Oregen.md)
+## [Oregen](Oregen)
