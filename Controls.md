@@ -20,7 +20,9 @@ These controls are optimized for shooters and minimal left hand movement.
 - V: Suck blood (as vampire)
 
 # Non-gameplay (UI) controls, other features
-- Disable PVP: `/scoreboard teams join nopvp`
+- Disable PVP: 
+  `/scoreboard teams option nopvp friendlyfire false`
+  `/scoreboard teams join nopvp`
 - ALT: Open extended building.
 - DELETE: Open AOA (Advent of Ascension) GUI
 - V: Change OreExcavate shape.
