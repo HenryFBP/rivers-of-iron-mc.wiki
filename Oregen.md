@@ -1,5 +1,9 @@
 # Oregen
 
+## Why is there so much goddamn iron?
+
+See modpack name.
+
 ## Where's the osmium?
 
 Due to unintended GregTech oregen changes, Mekanism osmium ore spawn is pretty nerfed.
