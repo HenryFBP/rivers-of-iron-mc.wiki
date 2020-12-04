@@ -10,7 +10,9 @@ Due to unintended GregTech oregen changes, Mekanism osmium ore spawn is pretty n
 
 I decided to roll with it, and just call this horrible bug a 'feature'.
 
-You're going to want to use GregTech platinum ore refinement steps to get tiny crumbs of osmium.
+You're going to want to use GregTech platinum/iridium ore refinement steps to get tiny crumbs of osmium.
+
+![Iridium ore being refined to produce little bits of osmium.](img/osmium.png)
 
 This is to encourage the use of GregTech.
 
